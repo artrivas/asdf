@@ -1,0 +1,12 @@
+# Install PyTorch/CUDA from the upstream GenieRedux conda environment first.
+# Do not let this file replace a working CUDA build of torch with a CPU wheel.
+fastapi>=0.110,<1
+uvicorn[standard]>=0.27,<1
+websockets>=12,<17
+msgpack>=1.0,<2
+numpy>=1.24,<3
+psutil>=5.9,<8
+Pillow>=10,<12
+opencv-python-headless>=4.8,<5
+httpx>=0.27,<1
+pytest>=8,<10

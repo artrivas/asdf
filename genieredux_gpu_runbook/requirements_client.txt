@@ -1,0 +1,5 @@
+# Local laptop only; no Torch, CUDA, FastAPI, or model dependencies required.
+pygame>=2.5.2,<3
+websockets>=12,<17
+msgpack>=1.0.7,<2
+numpy>=1.24,<3
